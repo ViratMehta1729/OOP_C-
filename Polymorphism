@@ -1,0 +1,35 @@
+1. Polymorphism means the same interface/API can have different implementations or behaviours depending on the type of object(a chain of inherited classes).
+
+class base{
+    public:
+    void fun()
+    {
+      cout<<"I am base class"<<endl;
+    }
+    virtual void fun1()
+    {
+      cout<<"I am base class"<<endl;
+    }
+};
+class derived: public base{
+    public:
+    void fun()
+    {
+      cout<<"I am derived class"<<endl;
+    }
+    void fun1 ()
+    {
+      cout<<"I am derived class"<<endl;
+    }
+};
+int main()
+{
+    base b;
+    derived d;
+    b.fun();  // I am base class
+    d.fun();  // I am derived class
+    base* ptr = &d;
+    ptr->fun1();  // I am derived class
+    ptr->fun();   // I am  base
+    return 0;
+}

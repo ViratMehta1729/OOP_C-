@@ -1,0 +1,28 @@
+1. Base class contain common properties
+2. Derived class will be more specific to the functionality
+
+class base1{
+    public:
+    int a;
+    base1(int x):a(x){}  
+};
+class base2{
+    public:
+    int b;
+    base2(int x):b(x){}  
+};
+class derived: public base1, public base2{
+    public:
+    int c;
+    derived(int a, int b, int c): c(c), base1(a), base2(b){}                               // constructor for derived class - VVI
+    void show()
+    {
+        cout<<a<<" "<<b<<" "<<c<<endl;
+    }
+};
+int main()
+{
+    derived d(1, 2, 3);
+    d.show();
+    return 0;
+}

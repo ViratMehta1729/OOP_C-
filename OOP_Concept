@@ -22,7 +22,9 @@ class student{
 
 
 int main() {
-  student s("virat", 8);
+  student s("shiva", 8);   // Stack memory
+  student* p = new student("hanuman");  // Heap memory
   s.Intro();
+  p->Intro();
   return 0;
 }

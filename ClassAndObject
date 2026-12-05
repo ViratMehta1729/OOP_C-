@@ -3,6 +3,8 @@ OOP - Object Oriented programming
 1. Class - Blueprint of object
 2. Object - Instance of Class
 3. By default access specifier is private
+4. Constructor will be called while object creation
+5. Destructor will be called while object goes out of the scope or deletion
 
 class student{
   public:              // Can be access by inherited class and outside
@@ -18,7 +20,7 @@ class student{
     {
         cout<<"My name is "<<name<<"."<<" I study in class "<<classes;
     }
-    ~student()
+    ~student()               // Destructor
     {
         // release any heap memory if allocated by object
     }

@@ -1,0 +1,23 @@
+1. Initialize function inside class and outside class
+
+class Movie{
+    public:
+    string name;
+    Movie(string name): name(name){}
+    void book()                                          // Inside class
+    {
+      cout<<name<<" is booked."<<endl;
+    }
+    void cancel();                                       // Always declare the function if you want to create function outside of class
+};
+void Movie::cancel()                                     // Outside class
+{
+    cout<<name<<" is cancelled."<<endl;
+}
+int main()
+{
+    Movie m("avatar");
+    m.book();
+    m.cancel();
+    return 0;
+}

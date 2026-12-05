@@ -18,6 +18,10 @@ class student{
     {
         cout<<"My name is "<<name<<"."<<" I study in class "<<classes;
     }
+    ~student()
+    {
+        // release any heap memory if allocated by object
+    }
 };
 
 

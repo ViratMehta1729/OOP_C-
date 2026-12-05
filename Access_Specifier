@@ -1,0 +1,22 @@
+1. Access specifier decide if member variable/function can be accessed by outside of object / derived class
+2. By default its private
+3. protected member variable can be access by derived class
+4. private member variable cannnot be access by derived class
+5. Private member can be accessed by friend function
+
+class base{
+    public:
+    private:
+    protected:
+};
+
+class derived: public base{
+      // base class member are inherited as per below table.
+
+};
+
+| Base Class Member | Public Inheritance | Protected Inheritance | Private Inheritance |
+|-------------------|--------------------|---------------------|-----------------------|
+|  public           | Public             |  Protected          |        Private        |
+|  protected        | Protected          |  Protected          |        Private        |
+|  private          | Not accessible     | Not accessible      |    Not accessible     |

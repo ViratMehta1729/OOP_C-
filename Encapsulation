@@ -1,0 +1,25 @@
+1. Hide private data, Make it available via APIs  // Get and SET APIs
+
+class salary{
+    private:
+    int amount;
+    public:
+    salary(int amount): amount(amount){}
+    void show()
+    {
+        cout<<"salary is "<<amount<<endl;
+    }
+    void modify(int final)
+    {
+        this->amount = final;
+    }
+  
+};
+
+int main()
+{
+    salary s(100);
+    s.modify(101);
+    s.show();
+    return 0;
+}

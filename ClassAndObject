@@ -13,7 +13,7 @@ class student{
     {
         this->name = name;
     }
-    student(string name, int classes):name(name), classes(classes){}  // Connstructor intilization can be done using : ,  , 
+    student(string name, int classes):name(name), classes(classes){}  // Connstructor intilization can be done using : ,  ,   // Constructor overloading
     void Intro()
     {
         cout<<"My name is "<<name<<"."<<" I study in class "<<classes;

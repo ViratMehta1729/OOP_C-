@@ -1,0 +1,28 @@
+OOP - Object Oriented programming
+
+1. Class - Blueprint of object
+2. Object - Instance of Class
+3. By default access specifier is private
+
+class student{
+  public:              // Can be access by inherited class and outside
+    int Id;
+    int classes;
+    string name;
+    student(string name)            // Constructor
+    {
+        this->name = name;
+    }
+    student(string name, int classes):name(name), classes(classes){}  // Connstructor intilization can be done using : ,  , 
+    void Intro()
+    {
+        cout<<"My name is "<<name<<"."<<" I study in class "<<classes;
+    }
+};
+
+
+int main() {
+  student s("virat", 8);
+  s.Intro();
+  return 0;
+}

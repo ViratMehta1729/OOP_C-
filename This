@@ -1,0 +1,27 @@
+1. this is a pointer to object to distinguish between class member variable and incoming variable
+2. It also get used to get captured by lambda function;
+
+class sorter{
+    public:
+    vector<int> data;
+    sorter(vector<int>&& p):data(move(p)){}                               // use && to capture rvalue
+    void show()
+    {
+        for(auto x: this->data)cout<<x<<" ";                              // this is used to reference member variable
+    }
+    void sortt()
+    {
+        sort(data.begin(), data.end(), [this](int x, int y){              // this is passed in capture to used by lambda function
+          // we can use this to capture all values
+          return x < y;
+        });
+    }
+  
+};
+
+int main()
+{
+    sorter s({1, 4, 3, 2});
+    s.sortt();
+    s.show();
+}

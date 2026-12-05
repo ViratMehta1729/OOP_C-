@@ -1,0 +1,28 @@
+1. friend function is not part of member variable.
+2. you need to declare in public space in class and pass the object
+3. Can we used to override policies
+
+class salary{
+    private:
+    int amount;
+    public:
+    salary(int amount): amount(amount){}
+    void show()
+    {
+        cout<<"salary is "<<amount<<endl;
+    }
+    friend void deduct(salary&, int);                   // declare friend function
+};
+
+void deduct(salary& s, int amount)                      // definiton of function
+{
+    s.amount-=amount;
+}
+
+int main()
+{
+    salary s(100);
+    deduct(s, 50);
+    s.show();
+    return 0;
+}

@@ -1,0 +1,24 @@
+1. A class is an abstract class if it has at least one pure virtual function.
+2. Base class pointer can point to derived classes and call their respective implementation.
+3. Interface snippet
+
+class Animal{
+    public:
+    virtual void sound() = 0;            // abstract class 
+};
+class dog: public Animal{
+    public:
+    void sound()
+    {
+        cout<<"woof woof"<<endl;
+    }
+
+};
+int main()
+{
+    Animal* ptr;
+    dog d;
+    ptr = &d;
+    ptr->sound();  // woof woof
+    return 0;
+}
